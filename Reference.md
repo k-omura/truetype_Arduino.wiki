@@ -1,4 +1,4 @@
-# public class  
+# Public  
 ## ttfout class
 * void setTruetype(truetypeClass *_ttf);
 
